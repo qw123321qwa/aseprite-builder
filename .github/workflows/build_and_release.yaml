@@ -51,8 +51,7 @@ jobs:
 
           platforms = {
               "windows": "windows-latest",
-              # Ubuntu 26.04 static OpenSSL dependencies break bundled libarchive.
-              "linux": "ubuntu-24.04",
+              # Ubuntu 26.04 static OpenSSL dependencies break bundled libarchive
               "macos": "macOS-latest",
           }
           selected = {}
